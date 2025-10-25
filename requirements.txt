@@ -1,0 +1,17 @@
+# Core libraries
+pandas>=1.5.0
+numpy>=1.24.0
+
+# NLP
+nltk>=3.8.1
+scikit-learn>=1.2.0
+
+# Web app
+streamlit>=1.25.0
+
+# For saving/loading models
+pickle5>=0.0.12  # optional, Python 3 has built-in pickle
+
+# Optional: For visualization (if needed later)
+matplotlib>=3.7.0
+seaborn>=0.12.2
