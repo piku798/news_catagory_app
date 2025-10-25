@@ -24,5 +24,8 @@ The web app is developed with **Streamlit**, providing a modern, responsive, and
 - Built with Python, Streamlit, and a trained **Naive Bayes NLP model**.
 
 ---
+## Output
+![Screenshot](https://github.com/piku798/news_catagory_app/blob/main/Screenshot_25-10-2025_163136_localhost.jpeg)
+
 
 
